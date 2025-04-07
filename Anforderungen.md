@@ -89,7 +89,10 @@ Hier werden die Mock-Ups und Wireframes zur Veranschaulichung der Benutzeroberfl
 
 ### Wireframes
 
-- **Landing Page:** ![Dashboard](uploads/58a46b26352f11d8ec27ef3e35dbab3a/Dashboard-1.jpg)
+- **Landing Page:** 
+
+![Dashboard](https://gitlab.bht-berlin.de/s71530/streakify/-/wikis/uploads/58a46b26352f11d8ec27ef3e35dbab3a/Dashboard-1.jpg)
+
 - **Landing Habitinfo:** ![Habitinfo](uploads/30f65f48e6a519f0c70054626b46c8d1/Habitinfo.jpg)
 - **Missionen:** ![Missionspage-1](uploads/753ab5a6457b0f7c6c18e51967b7e360/Missionspage-1.jpg)
 - **Shop:** ![Shoppage-1](uploads/710a2a0415823a706dd67f8283e8260d/Shoppage-1.jpg)
