@@ -30,4 +30,8 @@ Willkommen in der Wiki-Dokumentation von **Habito**! Hier findet ihr alle wichti
 
 ---
 
+Die Vollständige Systemdokumentation hier: 
+[Projektdokumentation_Streakify.pdf](https://github.com/user-attachments/files/19640212/Projektdokumentation_Streakify.pdf)
+
+
 Durch diese Gliederung könnt ihr gezielt Informationen finden und den aktuellen Entwicklungsstand sowie die Funktionsweise unseres Projekts nachvollziehen.
