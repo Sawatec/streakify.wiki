@@ -90,29 +90,36 @@ Hier werden die Mock-Ups und Wireframes zur Veranschaulichung der Benutzeroberfl
 ### Wireframes
 
 - **Landing Page:** 
+![Dashboard-1](https://github.com/user-attachments/assets/e00f2be2-359e-4bb8-b6a0-1e9763d5b40d)
 
-![Dashboard](https://gitlab.bht-berlin.de/s71530/streakify/-/wikis/uploads/58a46b26352f11d8ec27ef3e35dbab3a/Dashboard-1.jpg)
+- **Landing Habitinfo:** 
+![Habitinfo](https://github.com/user-attachments/assets/5bb5584e-0dc9-4822-922b-ba27bbddc22d)
 
-- **Landing Habitinfo:** ![Habitinfo](uploads/30f65f48e6a519f0c70054626b46c8d1/Habitinfo.jpg)
-- **Missionen:** ![Missionspage-1](uploads/753ab5a6457b0f7c6c18e51967b7e360/Missionspage-1.jpg)
-- **Shop:** ![Shoppage-1](uploads/710a2a0415823a706dd67f8283e8260d/Shoppage-1.jpg)
-- **Login:** ![1.Screen_Login](uploads/898c96cd8215d08a076efbfd3870dd91/1.Screen_Login.png)
-- **Registrierung:** ![Desktop_-_1](uploads/0c852b6e389be2963defb355c49d39a5/Desktop_-_1.png)
-- **Tutorial:** ![1._Landinpage__erstes_mal_besucht](uploads/3668ce319efd4ca0bc89f9c07387975b/1._Landinpage__erstes_mal_besucht.jpg) ![3](uploads/9d5f51b30b94a70f5b3d268760781348/3.jpg) ![3](uploads/979ce0a7678402063a6a0ffd48dbbc26/3.jpg) ![Tutorial_Dashboard_Einleitung](uploads/aedb46538e2a9880f703b48445464067/Tutorial_Dashboard_Einleitung.jpg) ![3](uploads/b8db4415eea840b064ae0d588cd89381/3.jpg) ![3](uploads/837016fda41c50363a42540702e59a68/3.jpg) ![3](uploads/4381a32b7fbbce2ee09bd32487ca6cd9/3.jpg) ![3-1](uploads/7ec9cbcaf305804763a78a88c94f8496/3-1.jpg) ![3-2](uploads/64aeac42a3de5d6936c878529867e8d3/3-2.jpg) ![3-3](uploads/085ccd92bd3307c0824ee2c740535091/3-3.jpg)
+- **Missionen:** ![Missionspage-1](https://github.com/user-attachments/assets/9b9f4dbd-bc2a-416b-ab6b-e6710d0689c4)
+- **Shop:** ![Shoppage-1](https://github.com/user-attachments/assets/a716589b-3b64-40cb-aa62-aedd72f19f3f)
+- **Login:** ![1 Screen_Login](https://github.com/user-attachments/assets/b7bd9e00-1ecc-43e6-ad35-35dcb87f9325)
+- **Registrierung:** ![Desktop_-_1](https://github.com/user-attachments/assets/b760801b-082d-4590-9475-4cfea990eb15)
+- **Tutorial:** ![1 _Landinpage__erstes_mal_besucht](https://github.com/user-attachments/assets/6436189c-8954-475a-abe3-894b00877230)
+![3](https://github.com/user-attachments/assets/7252a42b-8940-4938-97ce-60c62f41d8be)
+![3-1](https://github.com/user-attachments/assets/3747bcf2-ea60-48bf-b435-daf09b41f433)
+![Tutorial_Dashboard_Einleitung](https://github.com/user-attachments/assets/ed738b3d-677e-40be-8f71-c2dc5f4e08be)
+![3](https://github.com/user-attachments/assets/d6482759-b466-44d9-9515-05ebd809d528)
+![3-1](https://github.com/user-attachments/assets/22522b9b-21ab-4b61-8014-d4a05bd1a2d2)
+![3](https://github.com/user-attachments/assets/9709f8ed-d40a-4846-8980-785c62db4038)
+![3-1](https://github.com/user-attachments/assets/ad9f8dec-f558-4b65-902c-ec11e951a8d4)
+![3-2](https://github.com/user-attachments/assets/436a0975-a0f8-4d7e-9f64-af4dab3b346f)
+![3-3](https://github.com/user-attachments/assets/0aca1f0c-d38f-433e-8fb3-a2ddcc15258b)
+
 
 ### Mock-Ups
 
-- **Registrierung:** ![Registration_Version_7](uploads/927a3190b96b16a4d484ada24c78f6bb/Registration_Version_7.jpg)
-- **Login:**  ![Login_Version_2](uploads/88937760b33e549164b9e0631329e0bd/Login_Version_2.jpg)
-- **Dashboard:** ![Dashboard](uploads/e89347e3e7d821bb164cc67799778422/Dashboard.jpg)
-- **Missionen:** ![Missionspage](uploads/6ce899d1897119c8bc8ab05fe73aa203/Missionspage.jpg)
-- **Shop:** ![Shoppage](uploads/798899e0e6b9f86ff6bfc36b1f11a8a9/Shoppage.jpg)
-- **Tutorial:** ![Tutorial_2](uploads/c7ad9a429171bd6bd0dc9f9ac058b779/Tutorial_2.jpg)
+- **Registrierung:** ![grafik](https://github.com/user-attachments/assets/a23e4fe7-e9b7-42a7-b777-6c8b6359dc69)
+![grafik](https://github.com/user-attachments/assets/866775e7-5a28-4774-bebc-00fd6befcf49)
+![grafik](https://github.com/user-attachments/assets/48d02aec-69e8-4f41-9b68-70cb175bb11f)
 
-![Tutorial_3](uploads/7f190e30bc2009d74df34542d4f7a793/Tutorial_3.jpg)
-
-![Tutorial_1](uploads/c5e1cb2b5daaa4b4de2bd1c2747d6e0f/Tutorial_1.jpg)
-
+- **Login:**  ![grafik](https://github.com/user-attachments/assets/066751f3-79e5-4bf8-95e7-655d07c680b1)
+- **Dashboard:** ![Dashboard](https://github.com/user-attachments/assets/83aa783e-a01a-4ff4-af04-da8075d8d7d6)
+- **Missionen:** ![Missionspage](https://github.com/user-attachments/assets/c42141d6-a25e-4823-889c-8bab4c6b72b6)
 
 ---
 
