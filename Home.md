@@ -27,14 +27,6 @@ Willkommen in der Wiki-Dokumentation von **Habito**! Hier findet ihr alle wichti
 6. **[Entwicklungs- und Arbeitsprozesse](./Entwicklungs-und-Arbeitsprozesse)**  
    Beschreibung der Branching-Strategie, des Merging-Prozesses und der Organisation der Sprints und Issues.
 
-7. **[Tests](./Tests.md)**  
-   Erläuterung unserer Teststrategie und Testarten, inklusive Anleitungen für automatisierte und manuelle Tests.
-
-8. **[Projektdokumentation](./Projektdokumentation)**  
-   Dokumentiert den Fortschritt jedes einzelnen Teammitglieds 
-
-9. **[Weiterführende Links und Ressourcen](./Weiterführende-Links-und-Ressourcen)**  
-   Nützliche externe Ressourcen und Dokumentationen zu den eingesetzten Technologien.
 
 ---
 
