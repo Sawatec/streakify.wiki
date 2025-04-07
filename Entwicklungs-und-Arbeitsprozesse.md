@@ -110,6 +110,3 @@ Wir verwenden eine strukturierte Branching-Strategie, um die Entwicklung zu orga
 5. [Setup und Installation](./Setup-und-Installation)
 6. [CI/CD und Deployment](./CI-CD-und-Deployment)
 7. [Entwicklungs- und Arbeitsprozesse](./Entwicklungs-und-Arbeitsprozesse)
-8. [Tests](./Tests)
-9. [Projektdokumentation](./Projektdokumentation)
-10. [Weiterführende Links und Ressourcen](./Weiterführende-Links-und-Ressourcen)
